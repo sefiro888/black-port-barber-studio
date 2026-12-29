@@ -357,15 +357,6 @@ section>.marca-a.lista,footer>.marca-a.lista,html:not(.js) [data-agua]{backgroun
 @media(max-width:860px){.cab-ig,.in-q{display:none}.cm-l{display:flex;max-width:none;gap:8px}.cm-l [role=tab]{flex:1 1 0;min-width:0;padding:6px;align-items:center;flex-direction:column;gap:6px;font-size:.95rem;text-align:center;white-space:nowrap}.cm-i{width:100%;max-width:110px}}
 @media(max-width:760px){.in-f{grid-template-columns:1fr 1fr}.in-f a{aspect-ratio:1}.in-b{width:100%;text-align:center}}
 
-/* ---------- Tijeras de neón ---------- */
-.tp-cortes .tp-f{position:relative}.tp-cortes .tp-f::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0cf2,#0b0b0c8c 24%,#0b0b0c00 48%);pointer-events:none}
-.tj{position:absolute;z-index:2;left:0;top:50%;height:min(64%,520px);aspect-ratio:560/1130;translate:-50% -50%;cursor:pointer}.tj .neon{display:block;height:100%;width:100%}
-.tj .apagado path{stroke:#4a2320;stroke-width:25}.tj .halo path{stroke-width:38}.tj .halo{filter:blur(17px)}.tj .rojo path{stroke-width:27}.tj .nucleo path{stroke-width:19}.tj .alma path{stroke-width:9}
-.tj-a,.tj-b{transform-origin:0 0}.tj-a{transform:rotate(16deg)}.tj-b{transform:rotate(-16deg)}.js .tj:not(.tj-on) :is(.luz,.halo){opacity:0}
-.tj-on .luz path{animation:traza 1s cubic-bezier(.5,.1,.3,1) backwards}.tj-on .tj-a .luz path{animation-delay:.35s}.tj-on .tj-t .luz path{animation-delay:1s}.tj-on .halo{animation:tj-h .9s .7s backwards}@keyframes tj-h{from{opacity:0}}
-.tj-corta .tj-a{animation:tj-ca .9s ease-in-out}.tj-corta .tj-b{animation:tj-cb .9s ease-in-out}@keyframes tj-ca{0%,50%,100%{transform:rotate(16deg)}22%,72%{transform:rotate(5deg)}}@keyframes tj-cb{0%,50%,100%{transform:rotate(-16deg)}22%,72%{transform:rotate(-5deg)}}
-@media(max-width:860px){.tj{left:auto;right:10px;top:auto;bottom:12px;height:52%;translate:none}.tp-cortes .tp-f::after{background:linear-gradient(315deg,#0b0b0ce0,#0b0b0c66 34%,#0b0b0c00 58%)}}
-@media(prefers-reduced-motion:reduce){.tj *{animation:none!important}}
 /* Fondo de la portada de vídeo antes de que cargue */
 .pv-lugar{background-image:url(../img/portada-lugar.webp)!important}.pv-manos{background-image:url(../img/portada-manos.webp)!important}.pv-resultado{background-image:url(../img/portada-resultado.webp)!important}.pv-movil{background-image:url(../img/portada-movil.webp)!important}
 /* En el móvil, el selector de portadas queda por encima del botón redondo de Reservar */

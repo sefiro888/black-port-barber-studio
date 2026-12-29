@@ -264,13 +264,6 @@
   /* ---------- Trazo de spray bajo los títulos ---------- */
   if (!calma.matches) { const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); o.unobserve(e.target); } }), { threshold: .4 }); $$('.trazo').forEach(t => o.observe(t)); } else $$('.trazo').forEach(t => t.classList.add('visto'));
 
-  /* ---------- Tijeras de neón: se encienden, dan dos cortes y repiten al tocarlas o al ir a reservar ---------- */
-  $$('[data-tijeras]').forEach(x => {
-    const corta = () => { if (calma.matches || !x.classList.contains('tj-on')) return; x.classList.remove('tj-corta'); void x.offsetWidth; x.classList.add('tj-corta'); };
-    new IntersectionObserver((es, o) => { if (!es[0].isIntersecting) return; o.disconnect(); setTimeout(() => { x.classList.add('tj-on'); setTimeout(corta, 1900); }, 350); }, { threshold: .3 }).observe(x);
-    x.addEventListener('click', corta); const r = $('.btn-g', x.closest('section')); if (r) r.addEventListener('pointerenter', corta);
-  });
-
   /* ---------- Índice de página ---------- */
   const ind = $('.indice');
   if (ind) { const as = $$('a', ind), obj = as.map(a => $(a.getAttribute('href'))); const marca = () => { let n = -1; obj.forEach((x, i) => { if (x && x.getBoundingClientRect().top < innerHeight * .4) n = i; }); as.forEach((a, i) => { if (i === n && a.getAttribute('aria-current') !== 'true') { a.setAttribute('aria-current', 'true'); const u = a.closest('ul'); if (u.scrollWidth > u.clientWidth) u.scrollTo({ left: a.offsetLeft - 24, behavior: 'smooth' }); } else if (i !== n) a.removeAttribute('aria-current'); }); if (n < 0) as[0].closest('ul').scrollLeft = 0; }; addEventListener('scroll', marca, { passive: true }); marca(); }
