@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://sefiro888.github.io/black-port-barber-studio/sitemap.xml
